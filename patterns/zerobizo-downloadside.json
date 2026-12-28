@@ -1,0 +1,6 @@
+{
+  "__file": "wp_block",
+  "title": "Zerobizo · Downloadside",
+  "content": "<!-- wp:shortcode -->\n[zerobizo_download layout=\"page\"]\n<!-- /wp:shortcode -->",
+  "syncStatus": "unsynced"
+}

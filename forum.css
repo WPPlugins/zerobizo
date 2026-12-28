@@ -1,0 +1,125 @@
+.zb-forum {
+    --forum-text: light-dark(#192a4d, #eaf0ff);
+    --forum-muted: light-dark(#475c79, #b3c2db);
+    --forum-line: light-dark(#d5dfee, #3b5273);
+    --forum-card: light-dark(#fff, #1d2b42);
+    --forum-raised: light-dark(#edf3fc, #273c5c);
+    --forum-blue: light-dark(#2449b5, #b2caff);
+    --forum-on-blue: light-dark(#fff, #102343);
+    max-width: 52rem;
+    margin-inline: auto;
+    color: var(--forum-text);
+    overflow-wrap: anywhere;
+}
+.zb-forum :is(h2,h3,p) {margin: 0}
+.zb-forum h2 {font-size: clamp(1.25rem, 3vw, 1.65rem); line-height: 1.2}
+.zb-forum h3 {font-size: 1.16rem; line-height: 1.25}
+.zb-forum a {color: var(--forum-blue); text-underline-offset: .16em}
+.zb-forum :is(a,button,input,textarea,select):focus-visible {outline: 2px solid var(--forum-blue); outline-offset: 3px}
+.zb-forum-categories {margin-block: 0 1.5rem}
+.zb-forum-category-head,.zb-forum-results-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: .55rem 1rem;
+    margin-block-end: .75rem;
+}
+.zb-forum-category-head a {font-weight: 650}
+.zb-forum-category-head a[aria-current="page"] {color: var(--forum-text)}
+.zb-forum-categories ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(min(12rem,100%),1fr));
+    gap: .65rem;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+.zb-forum-categories li {
+    display: flex;
+    min-width: 0;
+    margin: 0;
+}
+.zb-forum-categories li a {
+    display: grid;
+    align-content: start;
+    width: 100%;
+    gap: .25rem;
+    padding: .8rem .95rem;
+    border: 1px solid var(--forum-line);
+    border-radius: .65rem;
+    background: var(--forum-card);
+    text-decoration: none;
+}
+.zb-forum-categories li a:hover,.zb-forum-categories li a[aria-current="page"] {
+    background: var(--forum-raised);
+    border-color: var(--forum-blue);
+}
+.zb-forum-categories li span {font-size: .88rem; line-height: 1.35; color: var(--forum-muted)}
+.zb-forum-categories li small {font-weight: 650; color: var(--forum-muted)}
+.zb-forum-entries {display: grid; gap: .55rem}
+.zb-forum-card,.zb-forum-form,.zb-forum-access,.zb-forum-empty,.zb-forum-status {
+    box-sizing: border-box;
+    padding: .9rem clamp(.8rem, 3vw, 1.25rem);
+    border: 1px solid var(--forum-line);
+    border-radius: .65rem;
+    background: var(--forum-card);
+}
+.zb-forum .zb-forum-back,.zb-forum .zb-forum-status {margin-block-end: .8rem}
+.zb-forum .zb-forum-status,.zb-forum .zb-forum-empty {background: var(--forum-raised)}
+.zb-forum .zb-forum-topic {margin-block-end: 1.15rem; padding-block: 1.2rem}
+.zb-forum-card h3 a {color: var(--forum-text); text-decoration: none}
+.zb-forum-card h3 a:hover {color: var(--forum-blue); text-decoration: underline}
+.zb-forum-card .zb-forum-tag {
+    color: var(--forum-blue);
+    font-weight: 680;
+    font-size: .8rem;
+    margin-block-end: .3rem;
+}
+.zb-forum-note {font-size: .87rem; line-height: 1.45; color: var(--forum-muted)}
+.zb-forum-meta {display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem .75rem}
+.zb-forum :is(h2,h3) + .zb-forum-meta {margin-block-start: .45rem}
+.zb-forum .zb-forum-message {margin-block-start: .65rem}
+.zb-forum-pages {display: flex; flex-wrap: wrap; gap: .5rem; margin-block-start: .75rem}
+.zb-forum-form,.zb-forum-access {margin-block-start: 1.2rem; scroll-margin-top: 1rem}
+.zb-forum-form {position: relative; display: grid; gap: .8rem}
+.zb-forum-form header .zb-forum-note {margin-block-start: .2rem}
+.zb-forum-access {display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; background: var(--forum-raised)}
+.zb-forum-access p {flex-basis: 100%; color: var(--forum-muted)}
+.zb-forum-fields {display: grid; grid-template-columns: minmax(0, .65fr) minmax(0, 1.35fr); gap: .8rem}
+.zb-forum-fields-single {grid-template-columns: minmax(0,1fr)}
+.zb-forum-form label {display: grid; gap: .3rem; min-width: 0; font-weight: 625}
+.zb-forum-form :is(input,textarea,select) {
+    width: 100%;
+    box-sizing: border-box;
+    min-height: 2.6rem;
+    color: var(--forum-text);
+    background: var(--forum-card);
+    border: 1px solid var(--forum-line);
+    border-radius: .4rem;
+    font: inherit;
+    padding: .5rem .65rem;
+}
+.zb-forum-form textarea {resize: vertical}
+.zb-forum-trap {position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap}
+.zb-forum :is(.zb-forum-primary,.zb-forum-secondary,.zb-forum-form button) {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 2.65rem;
+    padding: .38rem .8rem;
+    border: 1px solid var(--forum-line);
+    border-radius: .45rem;
+    background: var(--forum-card);
+    color: var(--forum-blue);
+    font: inherit;
+    font-weight: 650;
+    text-decoration: none;
+}
+.zb-forum :is(.zb-forum-primary,.zb-forum-form button) {background: var(--forum-blue); color: var(--forum-on-blue); border-color: transparent}
+.zb-forum :is(.zb-forum-primary,.zb-forum-secondary,.zb-forum-form button):hover {text-decoration: underline}
+.zb-forum-form button {justify-self: start; cursor: pointer}
+@media (max-width: 34rem) {
+    .zb-forum-categories ul {grid-template-columns: repeat(2,minmax(0,1fr))}
+    .zb-forum-fields {grid-template-columns: minmax(0,1fr)}
+}

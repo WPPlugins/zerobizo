@@ -1,0 +1,50 @@
+.zb-bon {
+    width: min(100%, 42rem);
+    margin-inline: auto;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+.zb-bon form, .zb-bon-copy, .zb-bon [role=status] {
+    box-sizing: border-box;
+    background: #f5f8ff;
+    border: 1px solid #d5def3;
+    border-radius: .9rem;
+    color: #152341;
+    padding: clamp(.85rem, 3vw, 1.5rem);
+    margin-block: 1rem;
+}
+.zb-bon form {
+    display: grid;
+    gap: .9rem;
+    grid-template-columns: minmax(0, 1fr);
+}
+.zb-bon summary {
+    font-weight: 650;
+    color: #163f9e;
+    cursor: pointer;
+    padding-block: .6rem;
+}
+.zb-bon input:not([type=checkbox]), .zb-bon select, .zb-bon textarea {
+    display: block;
+    box-sizing: border-box;
+    border: 1px solid #9aaccd;
+    border-radius: .5rem;
+    background: white;
+    color: #152341;
+    padding: .6rem;
+    width: 100%;
+    margin-top: .25rem;
+    font: inherit;
+}
+.zb-bon button {
+    background: #2355cd;
+    color: white;
+    font: inherit;
+    font-weight: 650;
+    border: 0;
+    border-radius: .55rem;
+    padding: .75rem 1rem;
+    cursor: pointer;
+}
+.zb-bon button:hover { background: #123b9e; }
+.zb-bon :focus-visible { outline: 3px solid #1745af; outline-offset: 3px; }

@@ -1,0 +1,273 @@
+.zb-download{max-width:860px;margin:24px auto;color:#111f3d;font:inherit}
+.zb-download .zb-download-main{display:grid;justify-items:start;gap:12px}
+.zb-download h2,.zb-download p{color:inherit;margin:0}
+.zb-download h2{font-size:clamp(24px,5vw,42px);line-height:1.15;font-weight:750}
+.zb-download-page .zb-download-main{padding:clamp(20px,5vw,42px);background:#e0efff;border-radius:20px}
+.zb-download-page .zb-download-main img{grid-row:1;width:clamp(54px,10vw,90px);height:auto}
+.zb-download-card{max-width:460px;padding:22px;background:#fff;border:1px solid #d5e0f0;border-radius:16px}
+.zb-download-card h2{font-size:clamp(22px,4vw,29px)}
+.zb-download-badge{border-radius:999px;padding:4px 11px;font-size:.85em;font-weight:700;color:#572490;background:#f0e2ff}
+.zb-download a{color:#123b9e}
+.zb-download .zb-download-button{display:inline-block;padding:12px 18px;border-radius:10px;background:#1d4ed8;color:#fff;text-decoration:none;font-weight:700}
+.zb-download .zb-download-button:hover{background:#153aa7;color:#fff}
+.zb-download .zb-download-node,.zb-download details{margin-top:12px}
+.zb-download-page .zb-download-node,.zb-download-page details{padding:14px 18px;border:1px solid #d5e0f0;background:white;border-radius:11px}
+.zb-download-node p{margin-bottom:5px}
+.zb-download summary{cursor:pointer;font-weight:680}
+.zb-download details p{margin-top:8px}
+.zb-download :is(a,summary):focus-visible{outline:2px solid #123b9e;outline-offset:3px}
+
+.zb-front-downloads {
+    --zb-library-blue: #1346c6;
+    --zb-library-edge: #bccce5;
+    --zb-library-soft: #e2ecfc;
+    background: #edf3fd;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+.zb-front-downloads .zb-front-header {
+    background: #fff;
+    border-bottom: 1px solid var(--zb-library-edge);
+    color: var(--zf-ink);
+    padding: 14px max(clamp(20px, 4vw, 64px), calc((100% - 1352px) / 2));
+}
+.zb-front-downloads .zb-front-header nav {
+    align-items: center;
+    gap: clamp(14px, 3vw, 36px);
+}
+.zb-front-downloads .zb-front-header nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    border-bottom: 3px solid transparent;
+    text-underline-offset: 4px;
+}
+.zb-front-downloads .zb-front-header nav a[aria-current="page"] {
+    border-bottom-color: var(--zb-library-blue);
+    font-weight: 720;
+}
+.zb-front-downloads .zb-front-brand img.zb-download-brand-mark {
+    width: auto;
+    max-width: 126px;
+    height: 40px;
+    object-fit: contain;
+}
+.zb-front-downloads .zb-front-body {
+    display: block;
+    flex: 1;
+    width: 100%;
+    max-width: 1480px;
+}
+.zb-front-downloads .zb-front-main {padding: clamp(28px, 6vw, 80px) clamp(20px, 4vw, 64px)}
+.zb-front-downloads h1.zb-download-heading {
+    font-size: clamp(34px, 5vw, 62px);
+    margin-bottom: clamp(24px, 4vw, 48px);
+    font-weight: 760;
+}
+.zb-download-directory--full {
+    display: grid;
+    gap: clamp(20px, 4vw, 36px);
+}
+.zb-library-toolbar {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px 24px;
+    flex-wrap: wrap;
+}
+.zb-library-toolbar nav, .zb-library-pages {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    flex: 1 1 300px;
+}
+.zb-library-toolbar nav a, .zb-library-pages a, .zb-library-code button, .zb-library-download-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    gap: 8px;
+    padding: 9px 15px;
+    border: 1px solid var(--zb-library-edge);
+    border-radius: 10px;
+    background: #fff;
+    color: var(--zf-ink);
+    text-decoration: none;
+    font: inherit;
+}
+.zb-library-toolbar nav a:hover, .zb-library-pages a:hover, .zb-library-code button:hover {
+    border-color: var(--zb-library-blue);
+    color: var(--zb-library-blue);
+}
+.zb-library-toolbar nav a[aria-current="page"], .zb-library-file .zb-library-download-button {
+    background: var(--zb-library-blue);
+    border-color: var(--zb-library-blue);
+    color: #fff;
+    font-weight: 700;
+}
+.zb-library-toolbar nav a[aria-current="page"]:hover, .zb-library-file .zb-library-download-button:hover {
+    background: #112f91;
+    color: #fff;
+}
+.zb-library-search {
+    position: relative;
+    flex: 0 1 340px;
+    min-width: min(230px, 100%);
+    margin: 0;
+}
+.zb-library-search input, .zb-library-code input {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    min-height: 44px;
+    border: 1px solid var(--zb-library-edge);
+    border-radius: 10px;
+    background: #fff;
+    color: var(--zf-ink);
+    padding: 8px 12px;
+    font: inherit;
+}
+.zb-library-search input {padding-left: 46px}
+.zb-library-search button {
+    position: absolute;
+    top: 2px;
+    bottom: 2px;
+    left: 3px;
+    width: 40px;
+    display: grid;
+    place-items: center;
+    border: 0;
+    border-radius: 8px;
+    padding: 0;
+    color: var(--zf-ink);
+    background: transparent;
+    cursor: pointer;
+}
+.zb-library-search-icon {
+    position: relative;
+    width: 15px;
+    height: 15px;
+    border: 2px solid currentColor;
+    border-radius: 50%;
+}
+.zb-library-search-icon::after {
+    position: absolute;
+    content: "";
+    right: -5px;
+    bottom: -3px;
+    width: 6px;
+    border-bottom: 2px solid currentColor;
+    transform: rotate(45deg);
+}
+.zb-library-visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+}
+.zb-library-files {padding: 0;list-style: none}
+.zb-download-directory--full .zb-library-files, .zb-download-directory--full .zb-library-empty {
+    border: 1px solid var(--zb-library-edge);
+    border-radius: 16px;
+    background: #fff;
+}
+.zb-library-file {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) max-content max-content;
+    align-items: center;
+    gap: 12px clamp(12px, 2.5vw, 32px);
+    margin: 0;
+    padding: clamp(15px, 2.5vw, 27px);
+}
+.zb-library-file + .zb-library-file {border-top: 1px solid var(--zb-library-edge)}
+.zb-library-file-mark {
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 9px;
+    color: var(--zb-library-blue);
+    background: var(--zb-library-soft);
+}
+.zb-library-file-name strong, .zb-library-file-name small {
+    display: block;
+    overflow-wrap: anywhere;
+}
+.zb-library-file-name strong {
+    font-size: clamp(17px, 2vw, 23px);
+    line-height: 1.3;
+}
+.zb-library-file-name small, .zb-library-file-meta {
+    color: var(--zf-muted);
+    font-size: .925rem;
+}
+.zb-library-file .zb-library-download-button svg, .zb-library-code svg {
+    flex: 0 0 auto;
+    width: 21px;
+    height: 21px;
+}
+.zb-download-directory--full .zb-library-empty {
+    padding: clamp(15px, 2.5vw, 27px);
+    color: var(--zf-muted);
+}
+.zb-library-code {
+    display: grid;
+    grid-template-columns: max-content minmax(180px, 1fr) max-content;
+    align-items: center;
+    gap: 12px 22px;
+    padding: clamp(15px, 2.5vw, 25px);
+    background: var(--zb-library-soft);
+    border-radius: 16px;
+}
+.zb-library-code label {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    font-weight: 690;
+}
+.zb-library-code label svg {color: var(--zb-library-blue)}
+.zb-library-code button {
+    border-color: var(--zb-library-blue);
+    color: var(--zb-library-blue);
+    cursor: pointer;
+}
+.zb-library-code button:hover {background: #f0f5ff}
+
+.zb-download-directory--embed {
+    background: var(--zf-card, #fff);
+    border: 1px solid var(--zf-border, #cedbf0);
+    border-radius: 16px;
+    padding: clamp(16px, 3vw, 26px);
+    margin-bottom: 20px;
+}
+.zb-download-directory--embed .zb-library-files li {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 6px;
+    flex-wrap: wrap;
+    padding: 9px 0;
+    border-bottom: 1px solid #dfe7f3;
+}
+.zb-download-directory--embed .zb-library-files a {font-weight: 650;overflow-wrap: anywhere}
+
+@media (max-width: 760px) {
+    .zb-library-search {flex: 1 1 240px}
+    .zb-library-file {
+        grid-template-columns: 44px minmax(0, 1fr);
+        grid-template-areas: "icon name" ". meta" ". button";
+    }
+    .zb-library-file-mark {grid-area: icon;width: 44px;height: 44px}
+    .zb-library-file-name {grid-area: name}
+    .zb-library-file-meta {grid-area: meta}
+    .zb-library-file .zb-library-download-button {grid-area: button;justify-self: start}
+    .zb-library-code {grid-template-columns: minmax(0, 1fr) auto}
+    .zb-library-code label {grid-column: 1 / -1}
+}
+@media (max-width: 400px) {
+    .zb-library-code {grid-template-columns: minmax(0, 1fr)}
+    .zb-library-code button {justify-self: start}
+}

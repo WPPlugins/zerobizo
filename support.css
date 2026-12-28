@@ -1,0 +1,10 @@
+.zb-support-box{max-width:42rem}
+.zb-support-form label{display:grid;gap:.45rem;margin-block:.6rem;min-width:0}
+.zb-support-form :is(input,textarea,select){width:100%;min-width:0;padding:.6em;border:1px solid currentColor;border-radius:.35rem;font:inherit;color:inherit;background:inherit}
+.zb-support-form button{cursor:pointer;padding:.6em 1em;font:inherit;border:1px solid currentColor;border-radius:.35rem}
+.zb-support-form[hidden]{display:none}
+.zb-support-messages{list-style:none;padding-inline-start:0}
+.zb-support-messages li{border:1px solid currentColor;border-radius:.4rem;padding:.65rem .85rem;margin-block:.55rem;overflow-wrap:anywhere}
+.zb-support-messages p{margin-block:.25rem 0;white-space:pre-wrap}
+.zb-support-launcher{position:fixed;z-index:90;inset:auto 1rem 1rem auto;padding:.6rem 1rem;border-radius:.4rem;background:#153643;color:#fff;text-decoration:none}
+.zb-support-launcher:hover,.zb-support-launcher:focus{color:#fff;text-decoration:underline}

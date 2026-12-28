@@ -1,0 +1,6 @@
+{
+  "__file": "wp_block",
+  "title": "Zerobizo · Downloadkort",
+  "content": "<!-- wp:shortcode -->\n[zerobizo_download layout=\"card\"]\n<!-- /wp:shortcode -->",
+  "syncStatus": "unsynced"
+}

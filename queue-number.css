@@ -1,0 +1,8 @@
+.zb-queue-number{display:grid;justify-items:center;gap:12px;padding:clamp(20px,7vw,72px);text-align:center;min-height:280px}
+.zb-queue-number h2,.zb-queue-number p{margin:0}
+.zb-queue-number output{font-size:clamp(3rem,15vw,12rem);line-height:1;font-weight:800;letter-spacing:-.03em}
+.zb-queue-number button{min-height:48px;padding:10px 24px;border:0;border-radius:8px;color:#fff;background:#244fc1;font:inherit;font-weight:700}
+.zb-queue-number button:disabled{opacity:.55}
+.zb-queue-number form{display:grid;justify-items:center;gap:12px}
+.zb-queue-number form [data-zb-contact]{margin-bottom:4px}
+.zb-queue-number form input{display:block;width:min(17rem,100%);margin:8px auto;padding:10px;font:inherit}
